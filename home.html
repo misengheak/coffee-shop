@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- ================= NAVBAR ================= -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">☕</span>
+                <h1 class="text-2xl font-bold text-amber-900">
+                    Coffee Shop
+                </h1>
+            </div>
+            <!-- Menu -->
+            <div class="hidden md:flex gap-10 font-medium">
+                <a href="home.html" class="hover:text-amber-600 transition">
+                    Home
+                </a>
+                <a href="menu.html" class="hover:text-amber-600 transition">
+                    Menu
+                </a>
+                <a href="about.html" class="hover:text-amber-600 transition">
+                    About
+                </a>
+                <a href="contact.html" class="hover:text-amber-600 transition">
+                    Contact
+                </a>
+            </div>
+            <!-- Button -->
+            <a href="menu.html"
+               class="bg-green-600 text-white px-5 py-3 rounded-lg
+                      hover:bg-green-700 hover:scale-105
+                      transition duration-300">
+                Get Start
+            </a>
+        </nav>
+    </header>
+
+    <!-- ================= HOME ================= -->
+    <section id="home"
+        class="bg-gradient-to-r from-blue-200 via-blue-500 to-blue-200">
+
+        <div class="max-w-7xl mx-auto px-6 py-32 text-center">
+
+            <h2 class="text-4xl md:text-6xl font-bold text-white">
+                Welcome to Our Coffee Shop
+            </h2>
+
+            <p class="text-white text-lg mt-6 max-w-2xl mx-auto">
+                Fresh coffee, delicious drinks, and a comfortable
+                place to relax and enjoy your day.
+            </p>
+
+            <div class="mt-8 flex justify-center gap-4">
+
+                <a href="menu.html"
+                   class="bg-amber-500 text-white px-6 py-3 rounded-lg
+                          hover:bg-amber-600 hover:scale-110
+                          transition duration-300">
+                    View Menu
+                </a>
+
+                <a href="contact.html"
+                   class="bg-white text-blue-600 px-6 py-3 rounded-lg
+                          hover:bg-gray-100 hover:scale-110
+                          transition duration-300">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+
+        <p>
+            © 2026 Coffee Shop. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

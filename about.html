@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- ================= NAVBAR ================= -->
+    <header class="bg-white shadow sticky top-0">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">☕</span>
+                <h1 class="text-2xl font-bold text-amber-900">
+                    Coffee Shop
+                </h1>
+            </div>
+            <!-- Menu -->
+            <div class="hidden md:flex gap-10 font-medium">
+                <a href="home.html" class="hover:text-amber-600 transition">
+                    Home
+                </a>
+                <a href="menu.html" class="hover:text-amber-600 transition">
+                    Menu
+                </a>
+                <a href="about.html" class="hover:text-amber-600 transition">
+                    About
+                </a>
+                <a href="contact.html" class="hover:text-amber-600 transition">
+                    Contact
+                </a>
+            </div>
+
+            <!-- Button -->
+            <a href="menu.html"
+               class="bg-green-600 text-white px-5 py-3 rounded-lg
+                      hover:bg-green-700 hover:scale-105
+                      transition duration-300">
+                Get Start
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="bg-gray-100 py-20 px-6">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-center text-amber-900">
+                About Us
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-10 items-center mt-12">
+
+                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0"
+                     alt="Coffee shop"
+                     class="w-full h-80 object-cover rounded-xl shadow">
+
+                <div>
+
+                    <h3 class="text-3xl font-bold">
+                        We Love Coffee ☕
+                    </h3>
+
+                    <p class="text-gray-600 mt-5 leading-7">
+                        We are a small coffee shop that loves serving
+                        fresh and delicious coffee. Our goal is to create
+                        a comfortable place where people can relax,
+                        study, and meet friends.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-4 mt-6">
+
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            ☕ Fresh Coffee
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            🌱 Quality Ingredients
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            😊 Friendly Service
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            📶 Free Wi-Fi
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+
+        <p>
+            © 2026 Coffee Shop. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

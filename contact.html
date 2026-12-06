@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- ================= NAVBAR ================= -->
+    <header class="bg-white shadow sticky top-0">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">☕</span>
+                <h1 class="text-2xl font-bold text-amber-900">
+                    Coffee Shop
+                </h1>
+            </div>
+            <!-- Menu -->
+            <div class="hidden md:flex gap-10 font-medium">
+                <a href="home.html" class="hover:text-amber-600 transition">
+                    Home
+                </a>
+                <a href="menu.html" class="hover:text-amber-600 transition">
+                    Menu
+                </a>
+                <a href="about.html" class="hover:text-amber-600 transition">
+                    About
+                </a>
+                <a href="contact.html" class="hover:text-amber-600 transition">
+                    Contact
+                </a>
+            </div>
+
+            <!-- Button -->
+            <a href="menu.html"
+               class="bg-green-600 text-white px-5 py-3 rounded-lg
+                      hover:bg-green-700 hover:scale-105
+                      transition duration-300">
+                Get Start
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="py-20 px-6">
+
+        <div class="max-w-5xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-center text-amber-900">
+                Contact Us
+            </h2>
+
+            <p class="text-center text-gray-500 mt-3">
+                We would love to hear from you
+            </p>
+
+
+            <div class="grid md:grid-cols-2 gap-10 mt-12">
+
+                <!-- Contact Information -->
+                <div>
+
+                    <h3 class="text-2xl font-bold">
+                        Get In Touch
+                    </h3>
+
+                    <p class="text-gray-600 mt-4">
+                        Have a question? Contact us and we will
+                        be happy to help you.
+                    </p>
+
+                    <div class="space-y-5 mt-8">
+
+                        <p>📍 Phnom Penh, Cambodia</p>
+
+                        <p>📞 +855 12 345 678</p>
+
+                        <p>✉️ coffeeshop@gmail.com</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Form -->
+                <form class="bg-white p-6 rounded-xl shadow-lg">
+
+                    <label class="block font-medium mb-2">
+                        Name
+                    </label>
+
+                    <input
+                        type="text"
+                        placeholder="Enter your name"
+                        class="w-full border border-gray-300    rounded-lg
+                               p-3 mb-5
+                               focus:outline-none focus:ring-2
+                               focus:ring-amber-500">
+
+
+                    <label class="block font-medium mb-2">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        class="w-full border border-gray-300 rounded-lg
+                               p-3 mb-5
+                               focus:outline-none focus:ring-2
+                               focus:ring-amber-500">
+
+
+                    <label class="block font-medium mb-2">
+                        Message
+                    </label>
+
+                    <textarea
+                        rows="4"
+                        placeholder="Write your message..."
+                        class="w-full border border-gray-300 rounded-lg
+                               p-3 mb-5
+                               focus:outline-none focus:ring-2
+                               focus:ring-amber-500"></textarea>
+
+
+                    <button
+                        type="submit"
+                        class="w-full bg-amber-500 text-white py-3
+                               rounded-lg font-bold
+                               hover:bg-amber-600
+                               hover:scale-105
+                               transition duration-300">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+
+        <p>
+            © 2026 Coffee Shop. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

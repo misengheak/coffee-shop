@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- ================= NAVBAR ================= -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">☕</span>
+                <h1 class="text-2xl font-bold text-amber-900">
+                    Coffee Shop
+                </h1>
+            </div>
+            <!-- Menu -->
+            <div class="hidden md:flex gap-10 font-medium">
+                <a href="home.html" class="hover:text-amber-600 transition">
+                    Home
+                </a>
+                <a href="menu.html" class="hover:text-amber-600 transition">
+                    Menu
+                </a>
+                <a href="about.html" class="hover:text-amber-600 transition">
+                    About
+                </a>
+                <a href="contact.html" class="hover:text-amber-600 transition">
+                    Contact
+                </a>
+            </div>
+            <!-- Button -->
+            <a href="menu.html"
+               class="bg-green-600 text-white px-5 py-3 rounded-lg
+                      hover:bg-green-700 hover:scale-105
+                      transition duration-300">
+                Get Started
+            </a>
+        </nav>
+    </header>
+    <!-- ================= MENU ================= -->
+    <section id="menu" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-amber-900">
+                Our Menu
+            </h2>
+            <p class="text-center text-gray-500 mt-3">
+                Choose your favorite coffee
+            </p>
+            <!-- Coffee Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+
+                <!-- Card 1 -->
+                <div class="group bg-white rounded-xl shadow-lg overflow-hidden
+                            hover:scale-105 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04"
+                        alt="Espresso"
+                        class="w-full h-56 group-hover:scale-115 transition duration-300 object-cover">
+                    </div>        
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">
+                            Espresso
+                        </h3>
+                        <p class="text-gray-500 mt-2">
+                            Strong and delicious classic coffee.
+                        </p>
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-xl font-bold text-amber-700">
+                                $2.00
+                            </span>
+                            <button
+                                class="bg-amber-500 text-white px-4 py-2 rounded-lg
+                                       hover:bg-amber-600 hover:scale-105
+                                       transition">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-white rounded-xl shadow-lg overflow-hidden
+                            hover:scale-105 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d"
+                        alt="Cappuccino"
+                        class="w-full h-56 group-hover:scale-115 transition duration-300 object-cover">
+                    </div>
+                        <div class="p-6">
+                        <h3 class="text-2xl font-bold">
+                            Cappuccino
+                        </h3>
+                        <p class="text-gray-500 mt-2">
+                            Smooth coffee with creamy milk foam.
+                        </p>
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-xl font-bold text-amber-700">
+                                $3.00
+                            </span>
+                            <button
+                                class="bg-amber-500 text-white px-4 py-2 rounded-lg
+                                       hover:bg-amber-600 hover:scale-105
+                                       transition">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-white rounded-xl shadow-lg overflow-hidden
+                            hover:scale-105 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772"
+                             alt="Latte"
+                             class="w-full h-56 group-hover:scale-115 transition duration-300 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">
+                            Latte
+                        </h3>
+                        <p class="text-gray-500 mt-2">
+                            Soft and creamy coffee for everyone.
+                        </p>
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-xl font-bold text-amber-700">
+                                $3.50
+                            </span>
+                            <button
+                                class="bg-amber-500 text-white px-4 py-2 rounded-lg
+                                       hover:bg-amber-600 hover:scale-105
+                                       transition">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group bg-white rounded-xl shadow-lg overflow-hidden
+                            hover:scale-105 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c"
+                             alt="Iced Coffee"
+                             class="w-full h-56 group-hover:scale-115 transition duration-300 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">
+                            Iced Coffee
+                        </h3>
+                        <p class="text-gray-500 mt-2">
+                            Cold and refreshing coffee drink.
+                        </p>
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-xl font-bold text-amber-700">
+                                $2.50
+                            </span>
+                            <button
+                                class="bg-amber-500 text-white px-4 py-2 rounded-lg
+                                       hover:bg-amber-600 hover:scale-105
+                                       transition">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="group bg-white rounded-xl shadow-lg overflow-hidden
+                            hover:scale-105 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e"
+                             alt="Mocha"
+                             class="w-full h-56 group-hover:scale-115 transition duration-300 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">
+                            Mocha
+                        </h3>
+                        <p class="text-gray-500 mt-2">
+                            Delicious coffee with chocolate flavor.
+                        </p>
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-xl font-bold text-amber-700">
+                                $3.50
+                            </span>
+                            <button
+                                class="bg-amber-500 text-white px-4 py-2 rounded-lg
+                                       hover:bg-amber-600 hover:scale-105
+                                       transition">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="group bg-white rounded-xl shadow-lg overflow-hidden
+                            hover:scale-105 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574"
+                             alt="Green Tea"
+                             class="w-full h-56 group-hover:scale-115 transition duration-300 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold">
+                            Green Tea
+                        </h3>
+                        <p class="text-gray-500 mt-2">
+                            Fresh and relaxing green tea.
+                        </p>
+                        <div class="flex justify-between items-center mt-5">
+                            <span class="text-xl font-bold text-amber-700">
+                                $2.00
+                            </span>
+                            <button
+                                class="bg-amber-500 text-white px-4 py-2 rounded-lg
+                                       hover:bg-amber-600 hover:scale-105
+                                       transition">
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+        <p>
+            © 2026 Coffee Shop. All Rights Reserved.
+        </p>
+    </footer>
+</body>
+</html>
